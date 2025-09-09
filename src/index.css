@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: hsl(220 91% 50%);
+  --accent: hsl(135 72% 45%);
+  --bg: hsl(218 15% 96%);
+  --surface: hsl(0 0% 100%);
+  --low: hsl(120 70% 40%);
+  --medium: hsl(30 80% 50%);
+  --high: hsl(0 80% 50%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #7c3aed 100%);
+  min-height: 100vh;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #7c3aed 100%);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gas-price-glow {
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
+}
